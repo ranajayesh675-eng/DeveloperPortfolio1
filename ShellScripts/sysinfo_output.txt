@@ -1,0 +1,27 @@
+======================================
+       SYSTEM INFORMATION REPORT
+======================================
+Name: Your Name
+Roll Number: YOUR_ROLL_NUMBER
+Date: Fri Dec  4 07:07:59 UTC 2026
+
+CPU INFORMATION
+--------------------------------------
+Model name:                              Oryon
+CPU(s):                                  8
+
+MEMORY INFORMATION
+--------------------------------------
+Total Memory: 7.5Gi
+Used Memory: 1.2Gi
+
+TOP 3 PROCESSES BY CPU USAGE
+--------------------------------------
+    PID COMMAND         %CPU
+  13268 MainThread       2.8
+  11561 MainThread       0.4
+  13001 MainThread       0.4
+
+======================================
+Report generated successfully.
+======================================
