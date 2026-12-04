@@ -1,0 +1,33 @@
+JAYESH RANA
+B.Tech CSE (AI & ML)
+
+K.R. Mangalam University
+Sohna, Gurugram
+Batch: 2026-2030
+
+GitHub: YOUR_GITHUB_URL
+LinkedIn: YOUR_LINKEDIN_URL
+
+EDUCATION
+B.Tech Computer Science and Engineering
+Specialisation: Artificial Intelligence and Machine Learning
+K.R. Mangalam University
+2026-2030
+
+TECHNICAL SKILLS
+Python
+HTML
+CSS
+Linux
+Bash Scripting
+Git and GitHub
+
+PROJECTS
+
+DeveloperPortfolio
+Description:
+A beginner developer portfolio demonstrating Linux
+commands, Bash scripting, API interaction, GitHub
+workflow, documentation and web development.
+
+GitHub: YOUR_REPOSITORY_URL
